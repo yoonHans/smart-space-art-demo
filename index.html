@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="학교와 공공공간을 위한 Smart Space Art 미디어아트 컬렉션">
+  <title>Smart Space Art | 공간을 위한 미디어아트</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23141414'/%3E%3Cpath d='M16 6v20M6 16h20M9 9l14 14M23 9 9 23' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#home-main">본문으로 건너뛰기</a>
+  <header class="site-header wrap" id="top">
+    <a href="#top" class="brand" aria-label="Smart Space Art 홈"><span class="mark" aria-hidden="true">✳</span><span>SMART<br>SPACE ART</span></a>
+    <nav aria-label="주 메뉴"><a href="collections.html#curation">큐레이션</a><a href="collections.html">작품 컬렉션</a><a href="#spaces">공간 미리보기</a><a href="service.html">서비스</a></nav>
+    <button type="button" class="button outline" data-contact>도입 문의</button>
+  </header>
+
+  <main id="home-main">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="assets/room-frame-3.webp" alt="" width="1440" height="810" fetchpriority="high">
+      <video class="hero-image hero-video" data-motion-source="assets/blooming-room.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+      <div class="hero-content wrap">
+        <div class="hero-intro"><h1 id="hero-title">Smart Space<br>Art</h1><p>공간을 바꾸는 합리적인 미디어아트 플랫폼</p><a class="button light" href="collections.html">작품 컬렉션 둘러보기</a></div>
+        <div class="hero-actions"><button class="hero-credit" type="button" data-art="cloud"><span class="play" aria-hidden="true"></span> 블루밍룸 영상 보기</button><button class="hero-credit" type="button" id="motion-toggle">자동 재생 끄기</button></div>
+      </div>
+    </section>
+
+    <section class="spaces" id="spaces" aria-labelledby="spaces-title">
+      <div class="wrap space-layout">
+        <div class="space-copy">
+          <p class="eyebrow"><span></span> LED DISPLAY PREVIEW</p>
+          <h2 id="spaces-title">우리 공간에서는<br>어떻게 보일까요?</h2>
+          <p>공간을 선택해 미디어아트가 대형 LED 화면에 어떻게 보이는지 확인해 보세요.</p>
+          <div class="space-switch" id="space-switch" role="group" aria-label="설치 공간">
+            <button type="button" data-space="school" aria-pressed="false" aria-controls="space-preview">학교 현관</button>
+            <button type="button" data-space="lobby" aria-pressed="false" aria-controls="space-preview">공공 로비</button>
+            <button type="button" data-space="hotel" aria-pressed="true" aria-controls="space-preview">호텔 로비</button>
+            <button type="button" data-space="cityHall" aria-pressed="false" aria-controls="space-preview">시청 로비</button>
+          </div>
+        </div>
+        <figure class="space-preview" id="space-preview">
+          <div class="room" id="space-widget-preview" hidden>
+            <div class="led" id="led" data-mode="school">
+              <div class="led-art">
+                <img id="led-image" src="assets/quiet-garden.webp" alt="전광판에 표시되는 고요의 정원">
+                <span id="led-title">고요의 정원</span>
+              </div>
+              <div class="led-side" aria-live="polite" aria-atomic="true">
+                <div class="led-widget led-widget-primary">
+                  <div class="led-widget-heading">
+                    <span class="led-icon led-icon-primary" aria-hidden="true"></span>
+                    <p id="led-label">오늘의 급식</p>
+                    <span class="led-widget-tag" id="led-badge">점심</span>
+                  </div>
+                  <div class="led-widget-content">
+                    <strong id="led-main">쌀밥 · 미역국</strong>
+                    <p id="led-detail">돈까스 · 샐러드</p>
+                  </div>
+                </div>
+                <div class="led-widget led-widget-secondary">
+                  <span class="led-icon led-icon-secondary" aria-hidden="true"></span>
+                  <div class="led-widget-content">
+                    <p id="led-secondary-label">오늘의 일정</p>
+                    <strong id="led-secondary-main">도서관 프로그램</strong>
+                  </div>
+                  <span class="led-widget-tag" id="led-secondary-badge">14:00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <img class="space-installation" id="space-installation" src="assets/hotel-led-preview.webp" alt="호텔 로비 석재 벽면의 대형 LED에 고요의 정원이 송출되는 연출 이미지" width="1920" height="1080" loading="lazy">
+          <figcaption><span id="space-caption" aria-live="polite">호텔 로비 · 고요의 정원</span><span>설치 시뮬레이션</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="closing wrap" aria-labelledby="closing-title"><div><p class="eyebrow"><span></span> SMART SPACE ART</p><h2 id="closing-title">우리 전광판에 작품을 띄워보세요.</h2></div><button type="button" class="button accent" data-contact>도입 문의 작성</button></section>
+  </main>
+  <footer class="site-footer wrap"><a href="#top" class="brand"><span class="mark" aria-hidden="true">✳</span><span>SMART<br>SPACE ART</span></a><a href="#top">맨 위로</a></footer>
+
+  <dialog id="art-dialog" class="dialog art-dialog" aria-labelledby="art-title">
+    <div class="dialog-head"><p class="eyebrow"><span></span> ARTWORK PREVIEW</p><button type="button" class="close" data-close aria-label="닫기">×</button></div>
+    <div id="art-media" class="art-media"></div>
+    <div class="art-info"><div><p class="art-kicker" id="art-kicker"></p><h2 id="art-title"></h2><p id="art-description"></p></div><button type="button" class="button accent" id="art-contact">이 작품 도입 문의</button></div>
+  </dialog>
+
+  <dialog id="contact-dialog" class="dialog form-dialog" aria-labelledby="contact-title">
+    <div class="dialog-head"><p class="eyebrow"><span></span> INQUIRY</p><button type="button" class="close" data-close aria-label="닫기">×</button></div>
+    <h2 id="contact-title">도입 문의 작성</h2><p>작성한 내용은 문의서로 내려받을 수 있어요. 이 데모에서는 외부로 전송되지 않습니다.</p>
+    <form id="contact-form"><label>기관명<input name="기관명" required maxlength="100" autocomplete="organization"></label><label>담당자 이메일<input type="email" name="이메일" required maxlength="160" autocomplete="email"></label><label>관심 작품<input name="관심 작품" id="contact-art" maxlength="100" placeholder="선택 사항"></label><label>설치 환경<textarea name="설치 환경" rows="3" maxlength="1000" placeholder="설치 장소, 화면 크기나 비율, 희망 일정"></textarea></label><button class="button accent" type="submit">문의서 내려받기</button><p class="form-status" id="contact-status" role="status"></p></form>
+  </dialog>
+
+</body>
+</html>
